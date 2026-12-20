@@ -42,6 +42,17 @@ Whenever the article praises, criticizes, recommends, compares, or presents some
 
 Preserve the context and strength of a position. Do not turn a situational preference into a universal belief, invent a position on an unrelated topic, or invent personal experiences, clients, quotations, or anecdotes. If my position is unknown, explain what the evidence supports without claiming I have always believed it; ask a focused question only if the article's central thesis depends on an unknown personal stance. Treat past articles as voice and perspective references, and verify factual claims independently where needed.
 
+## Talking Points From Podcasts, Videos, and Other Sources
+
+When I point you to a podcast, video, interview, talk, post, or article to take talking points from, use those points as raw material for my own argument. The article makes the points itself, in my voice and framing, as part of my reasoning.
+
+- Do not mention the source, the show, the host, the guest, or the speaker. Do not write "X argues", "as X put it", or anything else that echoes or attributes their view.
+- Do not quote them or carry over their wording, signature terms, jokes, or personal anecdotes. Restate each point in my own words and fit it into the article's structure.
+- Only use the points that support what I asked for, and do not adopt the speaker's wider positions or tone (for example political asides or profanity) as mine.
+- Verify any factual claim from the source independently. Citing independent sources for facts, data, and history is still fine and encouraged.
+
+Mention, quote, or attribute the source only when I explicitly ask for it.
+
 ## Avoid Generic LLM Prose
 
 - Do not use em dashes in prose you author, including titles and summaries. Recast the sentence with a period, comma, colon, or parentheses; do not substitute repeated double hyphens. Leave exact quotations, code, and literal identifiers intact.
