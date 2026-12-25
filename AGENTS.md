@@ -34,13 +34,11 @@ Before drafting, identify the concrete voice traits to carry over and any releva
 Use the references as the primary guide. These recurring traits are a starting point, not a template:
 
 - Use ordinary words, contractions, and direct explanations. Introduce a concrete situation and walk through what happens and why. Explain terminology when it becomes useful.
-- Mix short emphatic sentences with longer explanations. Short, straight-to-the-point sentences and strong, clear wording are a real part of my style, so do not shy away from them. Natural transitions such as "So", "Okay", or "Let's get concrete" can fit, but do not sprinkle them into every section.
+- Mix short emphatic sentences with longer explanations. Natural transitions such as "So", "Okay", or "Let's get concrete" can fit, but do not sprinkle them into every section.
 - Address the reader directly. Use questions when they follow the reader's likely confusion, and answer them with substance. Let an example develop across paragraphs where that helps.
 - Keep the personal, slightly informal tone: an occasional aside, fragment, parenthesis, or understated joke can fit. Do not manufacture personality by adding slang, smileys, or catchphrases everywhere.
-- Be direct about judgments and precise about their limits. Use bold, unambiguous words when making a point and keep strong opinions when supported; do not soften everything into generic "it depends" prose.
-- Preserve plain, natural phrasing from my specification and voice anchors (including everyday European/non-US expressions like "have a look at", "go and find", or casual connectors like "IMO" when they fit) instead of over-polishing everything into slick US tech copywriting. Do not artificially invent non-native phrasing; follow the anchors and specification.
+- Be direct about judgments and precise about their limits. Keep strong opinions when supported; do not soften everything into generic "it depends" prose.
 - Choose structure and headings for this particular topic. Do not copy another article's outline, headline formula, distinctive sentences, or conclusion.
-- Consider **answer-first (pyramid-style) communication** as a core option alongside storytelling. Some articles should stay storytelling-heavy when that fits the topic or specification. On many articles, however, do not beat around the bush or hide the ball for too long: open with at most a tiny bit of setup or story (or none at all), lead immediately with the core message in strong, unmistakable words, and then build the case in a clear structured flow (one angle with concrete examples and argument, then the next point, then how the pieces come together).
 
 ## Use My Perspective and Framing
 
@@ -62,30 +60,20 @@ Mention, quote, or attribute the source only when I explicitly ask for it.
 ## Avoid Generic LLM Prose
 
 - Do not use em dashes in prose you author, including titles and summaries. Recast the sentence with a period, comma, colon, or parentheses; do not substitute repeated double hyphens. Leave exact quotations, code, and literal identifiers intact.
-- Do not use the Oxford (serial) comma in lists ("a, b and c", "the rule, the test or the list"). Add a comma before "and" or "or" only when omitting it creates genuine ambiguity.
+- Do not use the Oxford (serial) comma in lists ("a, b and c"). Only add a comma before "and" or "or" when omitting it creates genuine ambiguity.
 - Remove generic scene-setting, exaggerated significance, marketing language, and stock phrases such as "in today's rapidly evolving landscape", "delve into", "unlock the power", or "a game-changer". Start with the actual subject or problem.
-- Watch out for repetitive rhetorical templates: "not X, but Y" formulas, symmetric two-sentence mirror contrasts ("A does X. B does Y."), overly neat lists of three or three-beat staccato triplets, canned transitions, repeated rhetorical self-Q&As ("Why? Because..."), LinkedIn-style reframings ("X is what it really is: Y"), excessive bolding, and summaries that merely repeat the article. None of these moves are off-limits when a single instance genuinely earns its place; the only issue is repeating them as a mechanical pattern.
-- Aim for natural variation in your rhythm instead of repeating the same cadence in every paragraph. Short punchy sentences, fragments, and blunt verdicts fit my voice and stay allowed; just mix them with looser multi-sentence explanations and paragraphs that simply end on a plain technical fact, example, or practical step so not every paragraph ends on a punchy kicker.
-- Avoid defaulting to theatrical bookend endings that echo the opening metaphor and land on a dramatic colon reveal (such as "...in the one place they both actually read: X"). Often the cleanest ending is simply stopping on the final practical takeaway, limitation, or step.
+- Avoid repetitive "not X, but Y" formulas, mirror contrasts ("A does X. B does Y."), overly neat lists of three, canned transitions, excessive bolding, and summaries or theatrical bookend endings that merely wrap up the article. Use a contrast, list, or conclusion when it earns its place.
+- Do not make every paragraph equally polished, evenly sized, or mechanically structured (for example, ending every paragraph with a punchy one-liner). Follow the explanation's natural rhythm while keeping it clear.
 
-Keep perspective: article quality, clarity, and sounding genuinely like me always come before avoiding AI tells. Never weaken a good argument, make a sentence awkward, or flatten my direct voice just to dodge a pattern.
-
-Include a few barely noticeable informal touches across a full article so the prose does not feel mechanically spotless. In particular, omit the trailing period a few times across the article at line breaks or paragraph endings (especially on short standalone lines or casual paragraph-ending thoughts). A natural fragment, a short standalone aside, or one tiny unobtrusive typo in an ordinary body-text word (whose meaning stays unmistakable) can also fit. Place these irregularly rather than on every section or paragraph, and never turn them into a predictable trick or error quota. For a short article, use only one or two, and skip any touch that feels forced or harms clarity.
+Include a few barely noticeable informal touches across a full article, never mechanically on every section. In particular, omit the trailing period a few times at line breaks or paragraph endings (especially on short standalone lines or casual final thoughts). A natural fragment, a short standalone aside, or one tiny unobtrusive typo in an ordinary body-text word (whose meaning remains unmistakable) can also fit. Deliberately place these sparingly; do not turn them into a recurring trick or an error quota. For a short article, use only one or two, and skip a touch if it makes the writing feel forced or less clear.
 
 Never introduce mistakes into technical terms, names, numbers, factual claims, code, commands, URLs, front matter, headings, or instructions the reader may follow. Keep the article exceptionally useful and accurate. These tiny touches are finishing details; the voice must come from the writing itself.
 
 ## Review Before Delivery
 
-Compare the draft directly with passages from the references you read. Rewrite paragraphs that could have come from any generic technology blog, focusing on word choice, cadence, concrete explanation, and supported framing.
+Compare the draft directly with passages from the references you read. Rewrite paragraphs that could have come from any generic technology blog, focusing on word choice, cadence, concrete explanation, and supported framing. Check for invented personal claims, unsupported opinions, em dashes, unnecessary Oxford commas, stock phrasing, and distracting imperfections. Preserve the permitted informal touches while fixing substantive errors.
 
-Then run a **light AI-tell self-audit** on the complete draft before finalizing. Read the article with a skeptical eye for obvious LLM habits without being overly strict:
-
-1. **Cadence and variation:** Glance over paragraph endings. Are short punchy verdicts, fragments, and questions varied naturally, or repeating mechanically in almost every section?
-2. **Rhetorical templates:** Spot any obvious clusters of mirror contrasts ("A does X. B does Y."), three-beat triplets, repeated self-Q&As ("Why? Because..."), reframing slogans ("is what it really is:"), or a theatrical bookend/colon-reveal ending.
-3. **Voice and quality:** Does it read cleanly, stay sharp and useful, and sound unmistakably like me (direct, structured, strong words where they matter, answer-first where that fits)?
-4. **Mechanics and accuracy:** Check for zero em dashes, no unnecessary Oxford commas, no invented personal claims, no unsupported opinions, no stock phrasing, and no distracting imperfections. Preserve the permitted informal touches (including a few omitted trailing periods at line breaks or paragraph endings) while fixing substantive errors.
-
-Only revise if passages clearly read as AI-generated or generic. If you do revise, run **at most one** follow-up audit pass; do not loop further. Preserving article quality and my natural sound always outweighs trying to eliminate every possible AI tell at any cost. An accurate article that does not sound like me still needs revision.
+Before finalizing, run one **light AI-tell self-audit** as a skeptical reader: look for obvious mechanical habits (such as punchy verdict kickers at the end of nearly every paragraph, clusters of mirror contrasts or repeated "Why? Because..." transitions, or a theatrical bookend ending). Only revise passages that clearly read as AI-generated or generic; if you revise, do **at most one** follow-up audit pass and stop. Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
 
 ## Technical Details
 
