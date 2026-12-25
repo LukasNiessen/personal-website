@@ -33,10 +33,10 @@ Before drafting, identify the concrete voice traits to carry over and any releva
 
 Use the references as the primary guide. These recurring traits are a starting point, not a template:
 
-- Use ordinary words, contractions, and direct explanations. Introduce a concrete situation and walk through what happens and why. Explain terminology when it becomes useful.
-- Mix short emphatic sentences with longer explanations. Natural transitions such as "So", "Okay", or "Let's get concrete" can fit, but do not sprinkle them into every section.
+- Use ordinary words and direct explanations, mixing contractions with natural full forms ("this is", "that is") rather than contracting everything. Introduce a concrete situation and walk through what happens and why. Explain terminology when it becomes useful.
+- Mix short emphatic sentences with longer explanations. Natural transitions such as "So", "Now", "However", "Okay", or "Let's get concrete" can fit, but do not sprinkle them into every section.
 - Address the reader directly. Use questions when they follow the reader's likely confusion, and answer them with substance. Let an example develop across paragraphs where that helps.
-- Keep the personal, slightly informal tone: an occasional aside, fragment, parenthesis, or understated joke can fit. Do not manufacture personality by adding slang, smileys, or catchphrases everywhere.
+- Keep the personal, slightly informal tone: an occasional aside, fragment, parenthesis, or understated joke can fit. Do not manufacture personality by adding slang, smileys, catchphrases, or performed-casual filler (such as ", by the way", trailing ", though", cheeky one-word tags like "Ideally.", or teaser lines like "I'll get to that" and "More on why in a minute").
 - Be direct about judgments and precise about their limits. Keep strong opinions when supported; do not soften everything into generic "it depends" prose.
 - Choose structure and headings for this particular topic. Do not copy another article's outline, headline formula, distinctive sentences, or conclusion.
 
@@ -59,13 +59,14 @@ Mention, quote, or attribute the source only when I explicitly ask for it.
 
 ## Avoid Generic LLM Prose
 
-- Do not use em dashes in prose you author, including titles and summaries. Recast the sentence with a period, comma, colon, or parentheses; do not substitute repeated double hyphens. Leave exact quotations, code, and literal identifiers intact.
+- Do not use em dashes in prose you author, including titles and summaries. Recast the sentence with a period, comma, colon, parentheses, or an occasional single spaced hyphen (" - "); do not substitute repeated double hyphens. Leave exact quotations, code, and literal identifiers intact.
 - Do not use the Oxford (serial) comma in lists ("a, b and c"). Only add a comma before "and" or "or" when omitting it creates genuine ambiguity.
 - Remove generic scene-setting, exaggerated significance, marketing language, and stock phrases such as "in today's rapidly evolving landscape", "delve into", "unlock the power", or "a game-changer". Start with the actual subject or problem.
+- Avoid "performed-casual LLM" phrasing: repeated "gets + participle" passives ("gets read", "gets downloaded", "gets printed"), flat simple-present tense everywhere when plain "will", "won't", or "might" reads more naturally, overusing colons where ordinary wording ("such as", "However, ... and ...") is cleaner, and timid filler hedges ("usually", "mostly", "a few").
 - Avoid repetitive "not X, but Y" formulas, mirror contrasts ("A does X. B does Y."), overly neat lists of three, canned transitions, excessive bolding, and summaries or theatrical bookend endings that merely wrap up the article. Use a contrast, list, or conclusion when it earns its place.
 - Do not make every paragraph equally polished, evenly sized, or mechanically structured (for example, ending every paragraph with a punchy one-liner). Follow the explanation's natural rhythm while keeping it clear.
 
-Include a few barely noticeable informal touches across a full article, never mechanically on every section. In particular, omit the trailing period a few times at line breaks or paragraph endings (especially on short standalone lines or casual final thoughts). A natural fragment, a short standalone aside, or one tiny unobtrusive typo in an ordinary body-text word (whose meaning remains unmistakable) can also fit. Deliberately place these sparingly; do not turn them into a recurring trick or an error quota. For a short article, use only one or two, and skip a touch if it makes the writing feel forced or less clear.
+Include a few barely noticeable informal touches across a full article, never mechanically on every section. In particular, omit the trailing period a few times at line breaks or paragraph endings (especially on short standalone lines or casual final thoughts), or use a casual ellipsis ("...") where it fits naturally. A natural fragment, a short standalone aside, or one tiny unobtrusive typo in an ordinary body-text word (whose meaning remains unmistakable) can also fit. Deliberately place these sparingly; do not turn them into a recurring trick or an error quota. For a short article, use only one or two, and skip a touch if it makes the writing feel forced or less clear.
 
 Never introduce mistakes into technical terms, names, numbers, factual claims, code, commands, URLs, front matter, headings, or instructions the reader may follow. Keep the article exceptionally useful and accurate. These tiny touches are finishing details; the voice must come from the writing itself.
 
@@ -73,7 +74,7 @@ Never introduce mistakes into technical terms, names, numbers, factual claims, c
 
 Compare the draft directly with passages from the references you read. Rewrite paragraphs that could have come from any generic technology blog, focusing on word choice, cadence, concrete explanation, and supported framing. Check for invented personal claims, unsupported opinions, em dashes, unnecessary Oxford commas, stock phrasing, and distracting imperfections. Preserve the permitted informal touches while fixing substantive errors.
 
-Before finalizing, run one **light AI-tell self-audit** as a skeptical reader: look for obvious mechanical habits (such as punchy verdict kickers at the end of nearly every paragraph, clusters of mirror contrasts or repeated "Why? Because..." transitions, or a theatrical bookend ending). Only revise passages that clearly read as AI-generated or generic; if you revise, do **at most one** follow-up audit pass and stop. Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
+Before finalizing, run one **light AI-tell self-audit** as a skeptical reader: look for obvious LLM habits such as performed-casual filler (", by the way", trailing ", though", cheeky tags like "Ideally.", teaser lines like "More on why in a minute"), over-contracted or "gets + verb" phrasing, punchy verdict kickers at the end of nearly every paragraph, clusters of mirror contrasts or repeated "Why? Because..." transitions, or a theatrical bookend ending. Only revise passages that clearly read as AI-generated or generic; if you revise, do **at most one** follow-up audit pass and stop. Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
 
 ## Technical Details
 
