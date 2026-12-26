@@ -78,23 +78,27 @@ Never introduce mistakes into technical terms, names, numbers, factual claims, c
 
 Compare the draft directly with passages from the references you read. Rewrite paragraphs that could have come from any generic technology blog, focusing on word choice, cadence, concrete explanation, and supported framing. Check for invented personal claims, unsupported opinions, em dashes, unnecessary Oxford commas, stock phrasing, and distracting imperfections. Preserve the permitted informal touches while fixing substantive errors.
 
-Then run **one mandatory humanizing edit pass across every section of the draft** (do not skip sections just because the draft looks clean to you, since models miss their own predictable wording). In each section, make 1-3 concrete, small wording edits that break uniform LLM consistency while keeping the prose natural and professional:
+Then run **one dedicated paragraph-by-paragraph rephrasing iteration** after writing the complete draft to the file. Re-read every prose paragraph in the file (leaving code blocks, commands, URLs, quotes, and technical terms intact) and apply **2-4 small, natural phrasing shifts per paragraph** (touching roughly half the sentences in every paragraph, not just a few spots per section). Do not skip paragraphs that already look clean to you, because maximally tight, textbook-canonical phrasing is the main signal detectors pick up.
 
-1. **Cut performed-casual filler:** remove ", by the way", trailing ", though", cheeky one-word tags ("Ideally."), and teaser lines ("I'll get to that", "You'll see in a second why that matters", "More on why in a minute").
-2. **Introduce subtle mixed forms:** un-contract a few "it's / that's / there's" into "this is / that is / we have" while leaving contractions elsewhere; shift a few flat present-tense verbs to "will / won't / might"; replace repeated "gets + participle" ("gets read", "gets downloaded", "gets printed") with plain "is + participle" in most places while keeping an occasional "gets".
-3. **Vary sentence joins and connectors:** replace a few colons with ordinary wording ("such as", " - "), merge an occasional choppy two-sentence beat with "However, ... and ...", or split a long "because" clause into two sentences; swap vague hedges ("usually", "mostly", "a few") for plain specifics ("often", "some", or direct statements).
-4. **Check obvious structural habits:** break up any streak of punchy one-liner paragraph endings, mirror contrasts, repeated "Why? Because..." transitions, or a theatrical bookend ending.
+Use these concrete shift types (mix them lightly so prose stays natural and professional):
 
-Concrete examples of the exact edit granularity to apply (do not copy these literally; apply the same kind of small shifts across the draft):
+1. **Loosen overly tight LLM phrasing (de-compression):** add small natural spoken words an LLM trims for economy ("so usually" -> "so that usually", "never heard of the rule" -> "never heard of the rule before", "The Because line" -> "Then the Because line", "from the beginning" -> "mentioned in the beginning"), and occasionally use "you + verb" instead of a bare imperative ("change the code, and don't touch" -> "you change the code, and you don't touch").
+2. **Swap #1-choice textbook grammar for a natural #2-choice form:** switch an infinitive to a gerund ("is to change the code" -> "is changing the code"), mix present perfect with simple past ("if you had never heard" -> "if you've never heard", "We added" -> "We've added"), mix flat simple present with "will / won't / might" ("It follows ... puts" -> "It will follow ... put", "can end up" -> "might end up"), mix contractions with full forms nearby ("it's" -> "this is", "that's" -> "that is", "there's already" -> "we already have"), and swap repeated "gets + participle" ("gets downloaded", "gets read") to plain "is + participle" while leaving an occasional "gets".
+3. **Cut performed-casual filler and vary connectors:** remove ", by the way", trailing ", though", cheeky one-word tags ("Ideally."), and teaser lines ("I'll get to that", "You'll see in a second why that matters", "More on why in a minute"); replace some colons with "such as" or " - "; merge an occasional choppy two-sentence beat with "However, ... and ..." or split a long "because" clause into two sentences; swap vague hedges ("usually", "mostly", "a few") for plain wording ("often", "some", or direct statements).
+4. **Break obvious structural streaks:** smooth out any run of punchy one-liner paragraph endings, mirror contrasts, repeated "Why? Because..." transitions, or a theatrical bookend ending.
 
-- Before: "Usually by people who never heard of it: a new teammate or a coding agent."
-  After: "Often by people who never heard of it, such as a new teammate or a coding agent."
+Concrete before/after examples of the exact edit density and feel to target (apply the same kind of small shifts, not these literal phrases):
+
+- Before: "so usually the right fix is to change the code"
+  After: "so that usually the right fix is changing the code"
+- Before: "Read that message as if you had never heard of the rule. You get the file, line and column. The Because line tells you why the rule exists. And the last paragraph tells you what to do: change the code, and don't touch the rule just to get green. We added that paragraph because of the shortcut problem from the beginning."
+  After: "Read that message as if you've never heard of the rule before. You get the file, line and column. Then the Because line tells you why the rule exists. And the last paragraph tells you what to do: you change the code, and you don't touch the rule just to get green. We've added that paragraph because of the shortcut problem mentioned in the beginning."
 - Before: "Full disclosure: it's my own library. ... You can do the same with other tools, though. I'll list a few at the end."
   After: "Full disclosure: this is my own library. ... However, you can do the same with other tools and I'll list some at the end."
 - Before: "It follows every import and puts whatever it finds into the bundle. ... In the bad case it doesn't, and server code ... gets downloaded by everyone who opens the page."
   After: "It will follow every import and put everything it finds into the bundle. ... In the bad case it won't, and server code ... is downloaded by everyone who visits your website."
 
-After that pass, do **at most one** quick final read-through to confirm nothing became awkward, inaccurate, or unprofessional, and stop (do not loop further). Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
+After that one rephrasing pass, do **at most one** quick read-through to verify nothing became awkward, inaccurate, or unprofessional, and stop (do not loop further). Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
 
 ## Technical Details
 
