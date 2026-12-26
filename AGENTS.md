@@ -33,7 +33,7 @@ Before drafting, identify the concrete voice traits to carry over and any releva
 
 Use the references as the primary guide. These recurring traits are a starting point, not a template:
 
-- Use ordinary words and direct explanations, mixing contractions with natural full forms ("this is", "that is") rather than contracting everything. Introduce a concrete situation and walk through what happens and why. Explain terminology when it becomes useful.
+- Use ordinary words, contractions, and direct explanations. Introduce a concrete situation and walk through what happens and why. Explain terminology when it becomes useful.
 - Mix short emphatic sentences with longer explanations. Natural transitions such as "So", "Now", "However", "Okay", or "Let's get concrete" can fit, but do not sprinkle them into every section.
 - Address the reader directly. Use questions when they follow the reader's likely confusion, and answer them with substance. Let an example develop across paragraphs where that helps.
 - Keep the personal, slightly informal tone: an occasional aside, fragment, parenthesis, or understated joke can fit. Do not manufacture personality by adding slang, smileys, catchphrases, or performed-casual filler (such as ", by the way", trailing ", though", cheeky one-word tags like "Ideally.", or teaser lines like "I'll get to that" and "More on why in a minute").
@@ -62,11 +62,15 @@ Mention, quote, or attribute the source only when I explicitly ask for it.
 - Do not use em dashes in prose you author, including titles and summaries. Recast the sentence with a period, comma, colon, parentheses, or an occasional single spaced hyphen (" - "); do not substitute repeated double hyphens. Leave exact quotations, code, and literal identifiers intact.
 - Do not use the Oxford (serial) comma in lists ("a, b and c"). Only add a comma before "and" or "or" when omitting it creates genuine ambiguity.
 - Remove generic scene-setting, exaggerated significance, marketing language, and stock phrases such as "in today's rapidly evolving landscape", "delve into", "unlock the power", or "a game-changer". Start with the actual subject or problem.
-- Avoid "performed-casual LLM" phrasing: repeated "gets + participle" passives ("gets read", "gets downloaded", "gets printed"), flat simple-present tense everywhere when plain "will", "won't", or "might" reads more naturally, overusing colons where ordinary wording ("such as", "However, ... and ...") is cleaner, and timid filler hedges ("usually", "mostly", "a few").
 - Avoid repetitive "not X, but Y" formulas, mirror contrasts ("A does X. B does Y."), overly neat lists of three, canned transitions, excessive bolding, and summaries or theatrical bookend endings that merely wrap up the article. Use a contrast, list, or conclusion when it earns its place.
 - Do not make every paragraph equally polished, evenly sized, or mechanically structured (for example, ending every paragraph with a punchy one-liner). Follow the explanation's natural rhythm while keeping it clear.
+- **Do not keep style, tense, or form hyper-consistent across the article.** Real human drafts are slightly inconsistent in small, harmless ways (while staying clear and professional):
+  - **Mix contractions and full forms** even in nearby sentences ("it's" in one sentence, "it is" or "this is" / "that is" in another; "doesn't" here, "does not" or "won't" there).
+  - **Mix verb tenses and modality** instead of locking every explanation in flat simple present (switch naturally between "follows / tells / breaks" and "will follow / will tell / won't / might end up", or "we stick to it" vs "we will stick to it").
+  - **Mix phrasing and passives** (alternate "is read / is downloaded" with occasional "gets broken", "no one" with "nobody", "we already have" with "there's already", plain "such as" or "However, ... and ..." instead of colons and trailing ", though").
+  - **Keep these inconsistencies subtle and natural.** The prose must still read cleanly and professionally, never messy or awkward.
 
-Include a few barely noticeable informal touches across a full article, never mechanically on every section. In particular, omit the trailing period a few times at line breaks or paragraph endings (especially on short standalone lines or casual final thoughts), or use a casual ellipsis ("...") where it fits naturally. A natural fragment, a short standalone aside, or one tiny unobtrusive typo in an ordinary body-text word (whose meaning remains unmistakable) can also fit. Deliberately place these sparingly; do not turn them into a recurring trick or an error quota. For a short article, use only one or two, and skip a touch if it makes the writing feel forced or less clear.
+Include a few barely noticeable informal touches across a full article, never mechanically on every section. In particular, omit the trailing period a few times at line breaks or paragraph endings (especially on short standalone lines or casual final thoughts), or use a casual ellipsis ("...") or a single spaced hyphen (" - ") where it fits naturally. A natural fragment, a short standalone aside, or one tiny unobtrusive typo in an ordinary body-text word (whose meaning remains unmistakable) can also fit. Deliberately place these sparingly; do not turn them into a recurring trick or an error quota. For a short article, use only one or two, and skip a touch if it makes the writing feel forced or less clear.
 
 Never introduce mistakes into technical terms, names, numbers, factual claims, code, commands, URLs, front matter, headings, or instructions the reader may follow. Keep the article exceptionally useful and accurate. These tiny touches are finishing details; the voice must come from the writing itself.
 
@@ -74,7 +78,23 @@ Never introduce mistakes into technical terms, names, numbers, factual claims, c
 
 Compare the draft directly with passages from the references you read. Rewrite paragraphs that could have come from any generic technology blog, focusing on word choice, cadence, concrete explanation, and supported framing. Check for invented personal claims, unsupported opinions, em dashes, unnecessary Oxford commas, stock phrasing, and distracting imperfections. Preserve the permitted informal touches while fixing substantive errors.
 
-Before finalizing, run one **light AI-tell self-audit** as a skeptical reader: look for obvious LLM habits such as performed-casual filler (", by the way", trailing ", though", cheeky tags like "Ideally.", teaser lines like "More on why in a minute"), over-contracted or "gets + verb" phrasing, punchy verdict kickers at the end of nearly every paragraph, clusters of mirror contrasts or repeated "Why? Because..." transitions, or a theatrical bookend ending. Only revise passages that clearly read as AI-generated or generic; if you revise, do **at most one** follow-up audit pass and stop. Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
+Then run **one mandatory humanizing edit pass across every section of the draft** (do not skip sections just because the draft looks clean to you, since models miss their own predictable wording). In each section, make 1-3 concrete, small wording edits that break uniform LLM consistency while keeping the prose natural and professional:
+
+1. **Cut performed-casual filler:** remove ", by the way", trailing ", though", cheeky one-word tags ("Ideally."), and teaser lines ("I'll get to that", "You'll see in a second why that matters", "More on why in a minute").
+2. **Introduce subtle mixed forms:** un-contract a few "it's / that's / there's" into "this is / that is / we have" while leaving contractions elsewhere; shift a few flat present-tense verbs to "will / won't / might"; replace repeated "gets + participle" ("gets read", "gets downloaded", "gets printed") with plain "is + participle" in most places while keeping an occasional "gets".
+3. **Vary sentence joins and connectors:** replace a few colons with ordinary wording ("such as", " - "), merge an occasional choppy two-sentence beat with "However, ... and ...", or split a long "because" clause into two sentences; swap vague hedges ("usually", "mostly", "a few") for plain specifics ("often", "some", or direct statements).
+4. **Check obvious structural habits:** break up any streak of punchy one-liner paragraph endings, mirror contrasts, repeated "Why? Because..." transitions, or a theatrical bookend ending.
+
+Concrete examples of the exact edit granularity to apply (do not copy these literally; apply the same kind of small shifts across the draft):
+
+- Before: "Usually by people who never heard of it: a new teammate or a coding agent."
+  After: "Often by people who never heard of it, such as a new teammate or a coding agent."
+- Before: "Full disclosure: it's my own library. ... You can do the same with other tools, though. I'll list a few at the end."
+  After: "Full disclosure: this is my own library. ... However, you can do the same with other tools and I'll list some at the end."
+- Before: "It follows every import and puts whatever it finds into the bundle. ... In the bad case it doesn't, and server code ... gets downloaded by everyone who opens the page."
+  After: "It will follow every import and put everything it finds into the bundle. ... In the bad case it won't, and server code ... is downloaded by everyone who visits your website."
+
+After that pass, do **at most one** quick final read-through to confirm nothing became awkward, inaccurate, or unprofessional, and stop (do not loop further). Never sacrifice article quality, clarity, or my natural voice from the reference articles just to avoid sounding like AI. An accurate article that does not sound like me still needs revision.
 
 ## Technical Details
 
